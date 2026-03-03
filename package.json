@@ -1,0 +1,68 @@
+{
+  "name": "aikora-studio",
+  "displayName": "aikora-studio",
+  "description": "Aikora Studio brings a beautiful anime-inspired theme and an interactive coding companion to your VS Code experience.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.109.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Aikora Studio Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/aikora-color-theme.json"
+      }
+    ],
+    "configuration": {
+      "title": "Aikora Studio",
+      "properties": {
+        "aikora.mode": {
+          "type": "string",
+          "enum": ["manual", "adaptive"],
+          "default": "adaptive",
+          "description": "Choose between manual mode or adaptive emotional mode."
+        },
+        "aikora.manualStyle": {
+          "type": "string",
+          "enum": ["calm", "flow", "deep-night"],
+          "default": "calm",
+          "description": "Select the emotional style when manual mode is enabled."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run package",
+    "compile": "npm run check-types && npm run lint && node esbuild.js",
+    "watch": "npm-run-all -p watch:*",
+    "watch:esbuild": "node esbuild.js --watch",
+    "watch:tsc": "tsc --noEmit --watch --project tsconfig.json",
+    "package": "npm run check-types && npm run lint && node esbuild.js --production",
+    "compile-tests": "tsc -p . --outDir out",
+    "watch-tests": "tsc -p . -w --outDir out",
+    "pretest": "npm run compile-tests && npm run compile && npm run lint",
+    "check-types": "tsc --noEmit",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.109.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "typescript-eslint": "^8.54.0",
+    "eslint": "^9.39.2",
+    "esbuild": "^0.27.2",
+    "npm-run-all": "^4.1.5",
+    "typescript": "^5.9.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}

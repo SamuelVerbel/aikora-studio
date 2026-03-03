@@ -1,0 +1,78 @@
+{
+  "name": "Aikora Studio Dark",
+  "type": "dark",
+  "colors": {
+    "editorIndentGuide.background": "#2a1b45",
+    "editorIndentGuide.activeBackground": "#a855f7",
+    "editorBracketMatch.border": "#c084fc",
+    "editorBracketMatch.background": "#3b1f5c55",
+    "editorLineNumber.foreground": "#5b4b80",
+    "editorLineNumber.activeForeground": "#c084fc",
+    "focusBorder": "#a855f7",
+    "editor.background": "#110b1f",
+    "editor.foreground": "#e0d4ff",
+    "activityBar.background": "#140d24",
+    "sideBar.background": "#120b20",
+    "titleBar.activeBackground": "#1a1030",
+    "statusBar.background": "#1a1030",
+    "editorCursor.foreground": "#c084fc",
+    "editor.lineHighlightBackground": "#1b1330",
+    "editor.selectionBackground": "#3b1f5c88",
+    "editorError.foreground": "#ff6b9a",
+    "editorWarning.foreground": "#fbbf24",
+    "editorInfo.foreground": "#60a5fa",
+    "editorError.border": "#ff6b9a",
+    "editorWarning.border": "#fbbf24"
+  },
+  "tokenColors": [
+    {
+      "scope": "comment",
+      "settings": {
+        "foreground": "#6b5a99",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": "string",
+      "settings": {
+        "foreground": "#c084fc"
+      }
+    },
+    {
+      "scope": "keyword",
+      "settings": {
+        "foreground": "#a855f7"
+      }
+    },
+    {
+      "scope": "variable",
+      "settings": {
+        "foreground": "#e0d4ff"
+      }
+    },
+    {
+      "scope": "function",
+      "settings": {
+        "foreground": "#d8b4fe"
+      }
+    },
+    {
+      "scope": ["storage.type", "storage.modifier"],
+      "settings": {
+          "foreground": "#c084fc"
+      }
+    },
+    {
+      "scope": "type",
+      "settings": {
+          "foreground": "#d8b4fe"
+      }
+    },
+    {
+      "scope": "constant.numeric",
+      "settings": {
+          "foreground": "#f0abfc"
+      }
+    }
+  ]
+}
