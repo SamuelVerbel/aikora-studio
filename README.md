@@ -1,71 +1,132 @@
-# aikora-studio README
+# Aikōra Studio 🌌
 
-This is the README for your extension "aikora-studio". After writing up a brief description, we recommend including the following sections.
+**Aikōra Studio** is a Visual Studio Code extension that transforms your coding environment with an **anime-inspired theme** and an **interactive coding companion** that lives inside your editor.
 
-## Features
-
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
-
-For example if there is an image subfolder under your extension project workspace:
-
-\!\[feature X\]\(images/feature-x.png\)
-
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
-
-## Requirements
-
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
-
-## Extension Settings
-
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
-
-For example:
-
-This extension contributes the following settings:
-
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
-
-## Known Issues
-
-Calling out known issues can help limit users opening duplicate issues against your extension.
-
-## Release Notes
-
-Users appreciate release notes as you update your extension.
-
-### 1.0.0
-
-Initial release of ...
-
-### 1.0.1
-
-Fixed issue #.
-
-### 1.1.0
-
-Added features X, Y, and Z.
+Designed for developers who enjoy immersive and aesthetic environments, Aikōra Studio blends visual beauty with playful interaction to make coding more enjoyable.
 
 ---
 
-## Following extension guidelines
+## ✨ Features
 
-Ensure that you've read through the extensions guidelines and follow the best practices for creating your extension.
+### 🎨 Anime-Inspired Theme
 
-* [Extension Guidelines](https://code.visualstudio.com/api/references/extension-guidelines)
+A carefully crafted color theme designed to create a calm, modern, and visually appealing development environment.
 
-## Working with Markdown
+* Soft contrast colors
+* Readable syntax highlighting
+* Optimized for long coding sessions
 
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
+### 🐾 Interactive Coding Companion *(Upcoming)*
 
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
+A small animated companion that appears inside your editor and reacts to your activity.
 
-## For more information
+Planned behaviors include:
 
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
+* Reacting while you type
+* Idle animations
+* Sleep mode when inactive
+* Fun visual interactions with your workflow
 
-**Enjoy!**
+### 🌌 Immersive Developer Experience
+
+Aikōra Studio aims to go beyond a simple theme by creating a **living coding environment**.
+
+Example preview:
+
+![theme preview](images/theme-preview.png)
+
+> Tip: Short GIF previews help users quickly understand how the extension works.
+
+---
+
+## 📦 Requirements
+
+To use Aikōra Studio you only need:
+
+* Visual Studio Code **v1.109.0 or higher**
+
+No additional dependencies are required.
+
+---
+
+## ⚙️ Extension Settings
+
+This extension may contribute the following settings in future versions:
+
+* `aikoraStudio.enableCompanion`
+  Enable or disable the coding companion.
+
+* `aikoraStudio.companionPosition`
+  Set where the companion appears in the editor.
+
+* `aikoraStudio.enableAnimations`
+  Enable or disable animations.
+
+---
+
+## ⚠️ Known Issues
+
+This extension is currently in early development.
+
+Possible limitations:
+
+* Companion animations are still under development.
+* Some UI interactions may change in future versions.
+
+If you encounter any issues, please report them in the repository.
+
+---
+
+## 📝 Release Notes
+
+### 0.0.1
+
+Initial development version.
+
+* Project structure created
+* Base extension configuration
+* Theme groundwork started
+
+---
+
+## 📚 Following Extension Guidelines
+
+This extension follows the official extension development practices provided by Microsoft.
+
+You can read more here:
+
+https://code.visualstudio.com/api/references/extension-guidelines
+
+---
+
+## 🧠 Development
+
+This project is built using the Visual Studio Code Extension API.
+
+Main technologies:
+
+* TypeScript
+* VS Code Extension API
+* Webview API (for the companion system)
+
+---
+
+## 🌍 Future Vision
+
+Planned features for Aikōra Studio include:
+
+* Multiple companions
+* Character personality system
+* Interaction with coding events
+* Customizable themes
+* Community character packs
+
+---
+
+## 💜 Aikōra
+
+Explore. Discover. Build your destiny.
+
+---
+
+**Enjoy coding with Aikōra Studio.**
